@@ -48,6 +48,8 @@ fix = {
 * only_in_ui `This fix is only applied in UI context.`
 * disable_in_ui `This fix is disabled in UI context.`
 
+***
+
 ## Fix Offset
 
 ```lua
@@ -64,6 +66,8 @@ offset = {
 * rotation `Defaults to Quaternion.identity().`
 * scale `Defaults to Vector3.one().`
 * node `Defaults to 1.`
+
+***
 
 # Fix Requirements
 
@@ -84,6 +88,8 @@ requirements = {
     }
 },
 ```
+
+***
 
 # Example
 
