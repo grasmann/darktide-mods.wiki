@@ -4,7 +4,7 @@
 This is used to initialize effects for attachments in UI context.
 ***
 `ui_item_init = function(world, attachment_unit, attachment_data, customization_item)`
-### Paramaters
+### Parameters
 * world `Userdata->World; The world the attachment was spawned in.`
 * attachment_unit `Userdata->Unit; The spawned attachment unit.`
 * attachment_data `Table; The attachment data as defined in mod / plugin.`
@@ -12,7 +12,7 @@ This is used to initialize effects for attachments in UI context.
 ## ui_item_deinit
 `ui_item_deinit = function(world, attachment_unit, attachment_data, customization_item)`
 This is used to uninitialize effects for attachments in UI context.
-### Paramaters
+### Parameters
 * world `Userdata->World; The world the attachment was spawned in.`
 * attachment_unit `Userdata->Unit; The spawned attachment unit.`
 * attachment_data `Table; The attachment data as defined in mod / plugin.`
