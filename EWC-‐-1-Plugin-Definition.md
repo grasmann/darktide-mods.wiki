@@ -49,6 +49,8 @@ attachment_name = {
 
 ## Weapon Fixes
 
+See [Weapon Fixes](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-6-Weapon-Fixes) for more info.
+
 ```lua
 autogun_p1_m1 = {
     {
