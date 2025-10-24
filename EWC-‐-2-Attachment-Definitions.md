@@ -31,6 +31,9 @@ attachment_name = {
 * custom_selection_group
 * flashlight_template
 * flashlight_attachment_slot
+* detach_attachments
+* validate_attachments
+* validation_default
 
 ## Optional callback functions
 * [ui_item_init](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#ui_item_init)
@@ -42,3 +45,33 @@ attachment_name = {
 * [on_perspective_change](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#on_perspective_change)
 * [on_update](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#on_update)
 * [on_update_item_visibility](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#on_update_item_visibility)
+
+# Detach - Validation Example
+
+The ogryn shovel has a few pommels that make up the whole model of the weapon.
+So, if these pommels are equipped we need to unequip the grip and head.
+Likewise if a grip or head is equipped, we want to unequip the exclusive pommel while equipping a normal pommel as a replacement.
+
+See [sapper shovel](extended_weapon_customization/scripts/mods/ewc/weapons/combataxe_p3_m1.lua) or [ogryn shovel](extended_weapon_customization/scripts/mods/ewc/weapons/ogryn_club_p1_m1.lua).
+
+```lua
+pommel = {
+    shovel_ogryn_pommel_01 = {
+        replacement_path = _item_melee.."/pommels/shovel_ogryn_pommel_01",
+        icon_render_unit_rotation_offset = {90, 30, 0},
+        icon_render_camera_position_offset = {-.05, -1.5, .5},
+        validation_default = true,
+        detach_attachments = {
+            -- Unequip exclusive pommel
+            "krieg_shovel_ogryn_full_01",
+            "prologue_shovel_ogryn_full_01",
+        },
+        validate_attachments = {
+            -- Validate other attachment slots
+            "grip",
+            "head",
+        },
+    },
+    -- ...
+},
+```
