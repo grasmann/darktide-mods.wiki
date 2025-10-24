@@ -10,20 +10,10 @@ Fixes can:
 {
     attachment_slot = my_attachment_slot,
     requirements = {
-        receiver = {
-            has = braced_receivers,
-        },
-        barrel = {
-            missing = braced_barrels,
-        }
+        -- Requirement definition
     },
     fix = {
-        offset = {
-            position = vector3_box(0, 0, .0325),
-            rotation = vector3_box(0, 0, 0),
-            scale = vector3_box(1, 1, 1),
-            node = 1,
-        },
+        -- Fix definition
     },
 },
 ```
@@ -40,15 +30,33 @@ Fixes can:
 * flashlight_template
 * flashlight_attachment_slot
 
+# Fix Offset
+
+```lua
+offset = {
+    position = vector3_box(0, 0, .0325),
+    rotation = vector3_box(0, 0, 0),
+    scale = vector3_box(1, 1, 1),
+    node = 1,
+},
+```
+
 # Fix Requirements
+
+The fix requirements
+* are defined as a table with sub-tables for attachment slots.
+* query defined attachment slots for certain attachment names / attachment name lists.
+* can query the current weapon if it `has` a certain attachment / an attachment in a name list or is `missing` it.
 
 ```lua
 requirements = {
+    -- Check if weapon has any of the braced autogun receivers
     receiver = {
-        has = braced_receivers,
+        has = "autogun_rifle_ak_receiver_01|autogun_rifle_ak_receiver_02|autogun_rifle_ak_receiver_03|autogun_rifle_ak_receiver_ml01",
     },
+    -- Check if weapon does NOT have any of the braced autogun barrels
     barrel = {
-        missing = braced_barrels,
+        missing = "autogun_rifle_barrel_ak_01|autogun_rifle_barrel_ak_02|autogun_rifle_barrel_ak_03|autogun_rifle_barrel_ak_04|autogun_rifle_barrel_ak_05|autogun_rifle_barrel_ak_06|autogun_rifle_barrel_ak_07|autogun_rifle_barrel_ak_08|autogun_rifle_barrel_ak_ml01",
     }
 },
 ```
