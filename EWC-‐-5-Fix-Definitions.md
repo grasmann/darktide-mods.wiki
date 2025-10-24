@@ -50,13 +50,13 @@ The fix requirements
 
 ```lua
 requirements = {
-    -- Check if weapon has any of the braced autogun receivers
+    -- Check if weapon has any of the braced autogun receivers ( list for example incomplete ).
     receiver = {
-        has = "autogun_rifle_ak_receiver_01|autogun_rifle_ak_receiver_02|autogun_rifle_ak_receiver_03|autogun_rifle_ak_receiver_ml01",
+        has = "autogun_rifle_ak_receiver_01|autogun_rifle_ak_receiver_02|autogun_rifle_ak_receiver_03",
     },
-    -- Check if weapon does NOT have any of the braced autogun barrels
+    -- Check if weapon does NOT have any of the braced autogun barrels ( list for example incomplete ).
     barrel = {
-        missing = "autogun_rifle_barrel_ak_01|autogun_rifle_barrel_ak_02|autogun_rifle_barrel_ak_03|autogun_rifle_barrel_ak_04|autogun_rifle_barrel_ak_05|autogun_rifle_barrel_ak_06|autogun_rifle_barrel_ak_07|autogun_rifle_barrel_ak_08|autogun_rifle_barrel_ak_ml01",
+        missing = "autogun_rifle_barrel_ak_01|autogun_rifle_barrel_ak_02|autogun_rifle_barrel_ak_03",
     }
 },
 ```
