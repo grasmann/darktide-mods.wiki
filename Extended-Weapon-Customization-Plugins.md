@@ -1,0 +1,42 @@
+Welcome to the darktide-mods wiki!
+
+### Attachment Definition
+
+```lua
+attachment_name = {
+    replacement_path = master_items_key,
+    icon_render_unit_rotation_offset = {0, 0, 0},
+    icon_render_camera_position_offset = {0, 0, 0},
+},
+```
+
+Plugin definition.
+
+```lua
+mod.extended_weapon_customization_plugin = {
+    attachment_slots = {
+        -- Weapon attachment slots
+    },
+    attachments = {
+        -- Weapon attachments
+    },
+    fixes = {
+        -- Weapon fixes
+    },
+    kitbashs = {},
+}
+```
+
+Weapon attachments.
+
+```lua
+autogun_p1_m1 = {
+    barrel = {
+        autogun_rifle_barrel_01 = {
+            replacement_path = _item_ranged.."/barrels/autogun_rifle_barrel_01",
+            icon_render_unit_rotation_offset = {90, -20, 90 - 30},
+            icon_render_camera_position_offset = {-.175, -2, 0},
+        },
+    },
+},
+```
