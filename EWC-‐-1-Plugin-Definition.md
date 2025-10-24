@@ -46,3 +46,29 @@ attachment_name = {
     icon_render_camera_position_offset = {0, 0, 0},
 },
 ```
+
+## Weapon Fixes
+
+```lua
+autogun_p1_m1 = {
+    {
+        attachment_slot = "barrel",
+        requirements = {
+            receiver = {
+                has = braced_receivers,
+            },
+            barrel = {
+                missing = braced_barrels,
+            }
+        },
+        fix = {
+            offset = {
+                position = vector3_box(0, 0, .0325),
+                rotation = vector3_box(0, 0, 0),
+                scale = vector3_box(1, 1, 1),
+                node = 1,
+            },
+        },
+    },
+},
+```
