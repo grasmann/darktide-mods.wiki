@@ -19,6 +19,8 @@ mod.extended_weapon_customization_plugin = {
 }
 ```
 
+***
+
 ## Weapon Attachments
 
 See [Weapon Attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-3-Weapon-Attachments) for more info.
@@ -65,6 +67,8 @@ autogun_p1_m1 = {
     },
 },
 ```
+
+***
 
 ## Weapon Fixes
 
