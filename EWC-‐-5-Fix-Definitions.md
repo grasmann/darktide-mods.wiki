@@ -20,17 +20,15 @@ Fixes can:
 
 ## Required parameters
 * attachment_slot `This is the attachment slot this fix applies to.`
-* fix.offset `Offset for the attachment; position, rotation, parent node, scale.`
+* fix `The definition of the fix to be applied.`
+
+## Fix
 
 ## Optional parameters
-* randomization_requirement
-* alternate_fire_override
-* crosshair_type
-* custom_selection_group
-* flashlight_template
-* flashlight_attachment_slot
+* only_in_ui `This fix is only applied in UI context.`
+* disable_in_ui `This fix is disabled in UI context.`
 
-# Fix Offset
+## Fix Offset
 
 ```lua
 offset = {
