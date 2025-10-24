@@ -22,9 +22,20 @@ Fixes can:
 * attachment_slot `This is the attachment slot this fix applies to.`
 * fix `The definition of the fix to be applied.`
 
-## Fix
+## Fix Definition
 
-## Optional parameters
+```lua
+fix = {
+    attach = {
+        -- Attach definitions.
+    },
+    hide = {
+        -- Hide definitions.
+    },
+},
+```
+
+### Optional parameters
 * only_in_ui `This fix is only applied in UI context.`
 * disable_in_ui `This fix is disabled in UI context.`
 
