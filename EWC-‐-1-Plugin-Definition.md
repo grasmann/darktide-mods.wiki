@@ -8,7 +8,7 @@ mod.extended_weapon_customization_plugin = {
         -- Weapon attachment slots
     },
     attachments = {
-        -- [Weapon attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-3-Weapon-Attachments)
+        -- Weapon attachments
     },
     fixes = {
         -- Weapon fixes
