@@ -22,6 +22,7 @@ mod.extended_weapon_customization_plugin = {
 ### Attachment Definitions
 
 Attachments are defined for specific weapons.
+See [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-2-Attachment-Definitions) for more info.
 
 ```lua
 attachment_name = {
