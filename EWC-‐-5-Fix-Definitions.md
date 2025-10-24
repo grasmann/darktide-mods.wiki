@@ -55,6 +55,8 @@ fix = {
 
 ## Fix.Offset
 
+Offset defines position, rotation and scale in relation to the node in the parent attachment.
+
 ```lua
 offset = {
     position = vector3_box(0, 0, .0325),
@@ -74,6 +76,8 @@ offset = {
 
 ## Fix.Attach
 
+Attach provides the possibility to contextually modify other attachment slots.
+
 ```lua
 attach = {
     attachment_slot = attachment_name,
@@ -82,6 +86,23 @@ attach = {
 
 ### Required parameters
 * attachment_slot `The specified attachment slot will be changed to the specified attachment.`
+
+***
+
+## Fix.Hide
+
+Hide provides the possibility to hide parts of an attachment.
+
+```lua
+hide = {
+    mesh = 1,
+    node = {2, 3},
+},
+```
+
+### Optional parameters
+* mesh `Can be a number or a table of numbers.`
+* node `Can be a number, string or list of numbers or strings.`
 
 ***
 
