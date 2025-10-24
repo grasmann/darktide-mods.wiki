@@ -3,7 +3,7 @@
 In order to be loaded a visible equipment plugin needs to implement a table with the specific name `visible_equipment_plugin`.
 
 ```lua
-mod.visible_equipment_plugin= {
+mod.visible_equipment_plugin = {
     offsets = {
         -- List of weapon offsets.
     },
