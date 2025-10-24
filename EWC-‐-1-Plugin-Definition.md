@@ -33,6 +33,8 @@ attachment_name = {
 
 ### Weapon Attachments
 
+See [Weapon Attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-3-Weapon-Attachments) for more info.
+
 ```lua
 autogun_p1_m1 = {
     barrel = {
