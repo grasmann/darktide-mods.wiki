@@ -8,3 +8,39 @@ weapon_template_name = {
     -- ...
 },
 ```
+
+## Example
+
+Changing the scale of magazines and as well as scale and position of bayonets.
+
+```lua
+{attachment_slot = "magazine",
+    requirements = {
+        magazine = {
+            has = autopistol_magazines,
+        },
+    },
+    fix = {
+        offset = {
+            position = vector3_box(0, 0, 0),
+            rotation = vector3_box(0, 0, 0),
+            scale = vector3_box(1, 1.8, 1),
+        },
+    },
+},
+{attachment_slot = "bayonet",
+    requirements = {
+        bayonet = {
+            has = rippergun_bayonets,
+        },
+    },
+    fix = {
+        offset = {
+            position = vector3_box(0, .28, .01),
+            rotation = vector3_box(0, 0, 0),
+            scale = vector3_box(.4, .4, .4),
+            node = 1,
+        },
+    },
+},
+```
