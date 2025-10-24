@@ -53,7 +53,7 @@ fix = {
 
 ***
 
-## Fix Offset
+## Fix.Offset
 
 ```lua
 offset = {
@@ -69,6 +69,19 @@ offset = {
 * rotation `Defaults to Quaternion.identity().`
 * scale `Defaults to Vector3.one().`
 * node `Defaults to 1.`
+
+***
+
+## Fix.Attach
+
+```lua
+attach = {
+    attachment_slot = attachment_name,
+},
+```
+
+## Required parameters
+* attachment_slot `The specified attachment slot will be changed to the specified attachment.`
 
 ***
 
