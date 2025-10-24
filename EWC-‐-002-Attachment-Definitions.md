@@ -28,8 +28,9 @@ attachment_name = {
 * randomization_requirement
 * alternate_fire_override
 * crosshair_type
-* hide_from_selection
-* custom_selection_group
+* hide_from_selection `When set to true the attachment is hidden from selection in the customization menu.`
+* custom_selection_group `Specify a custom selection group for the customization menu.`
+See [Localization](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-018-Localization#custom-selection-groups).
 * flashlight_template
 * flashlight_attachment_slot
 * detach_attachments
