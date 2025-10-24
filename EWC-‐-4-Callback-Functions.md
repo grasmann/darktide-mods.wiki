@@ -13,7 +13,7 @@ This callback is triggered when the attachment is initialized in UI context.
 ***
 
 ## ui_item_deinit
-This is used to uninitialize effects for attachments in UI context.
+This callback is triggered when the attachment is uninitialized in UI context.
 ### 
 `ui_item_deinit = function(world, attachment_unit, attachment_data)`
 ### Parameters
