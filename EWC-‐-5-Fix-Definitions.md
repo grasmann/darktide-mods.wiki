@@ -65,9 +65,10 @@ requirements = {
 
 The autogun receivers and barrels are incompatible without a fix.
 When a braced autogun barrel is combined with a non-braced receiver they don't fit.
+### 
 So, we have two fixes here.
-One fix moves the barrel up when a braced receiver is used with a non-braced barrel.
-The other fix moves the barrel down when a non-braced receiver is used with a braced barrel.
+* One fix moves the barrel up when a braced receiver is used with a non-braced barrel.
+* The other fix moves the barrel down when a non-braced receiver is used with a braced barrel.
 
 ```lua
 {
