@@ -175,7 +175,7 @@ requirements = {
 
 ***
 
-# Requirements Example
+## Requirements Example
 
 The autogun receivers and barrels are incompatible without a fix.
 When a braced autogun barrel is combined with a non-braced receiver they don't fit.
