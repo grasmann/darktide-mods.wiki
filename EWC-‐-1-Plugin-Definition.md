@@ -24,7 +24,7 @@ mod.extended_weapon_customization_plugin = {
 See [Weapon Attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-3-Weapon-Attachments) for more info.
 
 ```lua
-autogun_p1_m1 = {
+weapon_template_name = {
     attachment_slot = {
         -- List of attachment definitions
     },
@@ -71,7 +71,7 @@ autogun_p1_m1 = {
 See [Weapon Fixes](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-6-Weapon-Fixes) for more info.
 
 ```lua
-autogun_p1_m1 = {
+weapon_template_name = {
     -- List of fix definitions.
 },
 ```
@@ -79,6 +79,20 @@ autogun_p1_m1 = {
 ### Fix Definitions
 
 See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-5-Fix-Definitions) for more info.
+
+```lua
+{
+    attachment_slot = target_attachment_slot,
+    requirements = {
+        -- Requirement definition.
+    },
+    fix = {
+        -- Fix definition.
+    },
+},
+```
+
+### Example
 
 ```lua
 {
