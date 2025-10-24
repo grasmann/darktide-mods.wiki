@@ -1,6 +1,6 @@
 # Attachment Definitions
 
-Attachments are defined for a specific weapon.
+Attachments are defined in a table with various parameters.
 
 ```lua
 attachment_name = {
