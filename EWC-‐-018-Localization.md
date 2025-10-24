@@ -2,7 +2,7 @@
 
 ## Custom selection groups
 
-Custom selection groups must be localized globally like so:
+Attachment definitions can spefify a custom selection group. Custom selection groups must be localized globally like so:
 
 ```lua
 local mod = get_mod("your_plugin")
@@ -12,6 +12,15 @@ mod:add_global_localize_strings({
         en = "My Slot",
     },
 })
+```
+
+```lua
+autogun_rifle_sight_01 = {
+    replacement_path = _item_ranged.."/sights/autogun_rifle_sight_01",
+    icon_render_unit_rotation_offset = {90, 0, -95},
+    icon_render_camera_position_offset = {.035, -.1, .175},
+    custom_selection_group = "your_custom_group",
+},
 ```
 
 ## Attachment slots
