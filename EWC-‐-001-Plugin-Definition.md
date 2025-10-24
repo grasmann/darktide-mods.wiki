@@ -23,7 +23,7 @@ mod.extended_weapon_customization_plugin = {
 
 ## Weapon Attachments
 
-See [Weapon Attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-3-Weapon-Attachments) for more info.
+See [Weapon Attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-003-Weapon-Attachments) for more info.
 
 ```lua
 weapon_template_name = {
@@ -35,7 +35,7 @@ weapon_template_name = {
 
 ### Attachment Definitions
 
-See [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-2-Attachment-Definitions) for more info.
+See [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions) for more info.
 
 ```lua
 attachment_name = {
@@ -72,7 +72,7 @@ autogun_p1_m1 = {
 
 ## Weapon Attachment Slots
 
-See [Weapon Attachment Slots](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-8-Weapon-Attachment-Slots) for more info.
+See [Weapon Attachment Slots](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-008-Weapon-Attachment-Slots) for more info.
 
 ```lua
 weapon_template_name = {
@@ -84,7 +84,7 @@ weapon_template_name = {
 
 ### Attachment Slot Definitions
 
-See [Attachment Slot Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-7-Attachment-Slot-Definitions) for more info.
+See [Attachment Slot Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-007-Attachment-Slot-Definitions) for more info.
 
 ```lua
 attachment_slot = {
@@ -128,7 +128,7 @@ bolter_p1_m1 = {
 
 ## Weapon Fixes
 
-See [Weapon Fixes](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-6-Weapon-Fixes) for more info.
+See [Weapon Fixes](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-006-Weapon-Fixes) for more info.
 
 ```lua
 weapon_template_name = {
@@ -138,7 +138,7 @@ weapon_template_name = {
 
 ### Fix Definitions
 
-See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-5-Fix-Definitions) for more info.
+See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-005-Fix-Definitions) for more info.
 
 ```lua
 {
