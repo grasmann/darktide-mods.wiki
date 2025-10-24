@@ -2,6 +2,7 @@
 
 ## ui_item_init
 This is used to initialize effects for attachments in UI context.
+### `ui_item_init = function(world, attachment_unit, attachment_data, customization_item)`
 ### Parameters
 * world `Userdata->World; The world the attachment was spawned in.`
 * attachment_unit `Userdata->Unit; The spawned attachment unit.`
