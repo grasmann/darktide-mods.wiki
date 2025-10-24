@@ -17,10 +17,10 @@ Fixes can:
 {
     attachment_slot = my_attachment_slot,
     requirements = {
-        -- Requirement definitions
+        -- Requirement definitions.
     },
     fix = {
-        -- Fix definition
+        -- Fix definitions.
     },
 },
 ```
@@ -36,6 +36,9 @@ fix = {
     },
     hide = {
         -- Hide definitions.
+    },
+    offset = {
+        -- Offset definitions.
     },
 },
 ```
@@ -71,7 +74,7 @@ offset = {
 
 # Fix Requirements
 
-The fix requirements
+The fix requirements:
 * are defined as a table with sub-tables for attachment slots.
 * query defined attachment slots for certain attachment names / attachment name lists.
 * can query the current weapon if it `has` a certain attachment / an attachment in a name list or is `missing` it.
