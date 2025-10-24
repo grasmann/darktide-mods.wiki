@@ -2,6 +2,14 @@
 
 Attachments are defined for a specific weapon.
 
+```lua
+attachment_name = {
+    replacement_path = master_items_key,
+    icon_render_unit_rotation_offset = {0, 0, 0},
+    icon_render_camera_position_offset = {0, 0, 0},
+},
+```
+
 ## Required parameters
 * replacement_path `This is the name of the attachment in the master items table. It must be unique.`
 * icon_render_unit_rotation_offset `This is the position offset of the attachment when rendered as an icon.`
@@ -25,11 +33,3 @@ Attachments are defined for a specific weapon.
 * [on_perspective_change](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#on_perspective_change)
 * [on_update](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#on_update)
 * [on_update_item_visibility](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#on_update_item_visibility)
-
-```lua
-attachment_name = {
-    replacement_path = master_items_key,
-    icon_render_unit_rotation_offset = {0, 0, 0},
-    icon_render_camera_position_offset = {0, 0, 0},
-},
-```
