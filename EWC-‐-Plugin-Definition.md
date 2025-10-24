@@ -13,7 +13,9 @@ mod.extended_weapon_customization_plugin = {
     fixes = {
         -- Weapon fixes
     },
-    kitbashs = {},
+    kitbashs = {
+        -- Kitbash list
+    },
 }
 ```
 
