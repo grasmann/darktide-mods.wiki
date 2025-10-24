@@ -5,19 +5,7 @@ The attachment slot sub-tables are [Attachment Slot Definitions](https://github.
 
 ```lua
 weapon_template_name = {
-    attachment_slot = {
-        parent_slot = parent_slot_name,
-        default_path = master_items_key,
-        -- Integrated fix defining offset
-        fix = {
-            offset = {
-                position = vector3_box(.05, .24, .1),
-                rotation = vector3_box(0, 0, 0),
-                scale = vector3_box(1, 1, 1),
-                node = 1,
-            },
-        },
-    },
+    -- List of attachment slot definitions.
 },
 ```
 
