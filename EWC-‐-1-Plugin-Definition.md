@@ -53,23 +53,31 @@ See [Weapon Fixes](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-
 
 ```lua
 autogun_p1_m1 = {
-    {
-        attachment_slot = "barrel",
-        requirements = {
-            receiver = {
-                has = braced_receivers,
-            },
-            barrel = {
-                missing = braced_barrels,
-            }
+    -- list of fixes
+},
+```
+
+### Fix Definitions
+
+See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-5-Fix-Definitions) for more info.
+
+```lua
+{
+    attachment_slot = "barrel",
+    requirements = {
+        receiver = {
+            has = braced_receivers,
         },
-        fix = {
-            offset = {
-                position = vector3_box(0, 0, .0325),
-                rotation = vector3_box(0, 0, 0),
-                scale = vector3_box(1, 1, 1),
-                node = 1,
-            },
+        barrel = {
+            missing = braced_barrels,
+        }
+    },
+    fix = {
+        offset = {
+            position = vector3_box(0, 0, .0325),
+            rotation = vector3_box(0, 0, 0),
+            scale = vector3_box(1, 1, 1),
+            node = 1,
         },
     },
 },
