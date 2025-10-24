@@ -41,6 +41,12 @@ offset = {
 },
 ```
 
+## Optional parameters
+* position `Defaults to Vector3.zero().`
+* rotation `Defaults to Quaternion.identity().`
+* scale `Defaults to Vector3.one().`
+* node `Defaults to 1.`
+
 # Fix Requirements
 
 The fix requirements
