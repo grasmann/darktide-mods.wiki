@@ -27,7 +27,7 @@ This is used to uninitialize effects for attachments in UI context.
 ## on_impact
 This callback is triggered when the weapon with the attachment is damaging an enemy.
 ### 
-on_impact = function(attachment_callback_extension, attachment_slot_data, hit_position, hit_unit, attack_type, damage_profile)
+`on_impact = function(attachment_callback_extension, attachment_slot_data, hit_position, hit_unit, attack_type, damage_profile)`
 ### Parameters
 * attachment_callback_extension
 * attachment_slot_data
@@ -35,9 +35,67 @@ on_impact = function(attachment_callback_extension, attachment_slot_data, hit_po
 * hit_unit
 * attack_type
 * damage_profile
+
+***
+
 ## on_attack
+This callback is triggered when the weapon with the attachment is attacking.
+### 
+`on_attack = function(attachment_callback_extension, attachment_slot_data, hit_units)`
+### Parameters
+* attachment_callback_extension
+* attachment_slot_data
+* hit_units
+
+***
+
 ## on_wield
+This callback is triggered when the weapon with the attachment is wielded.
+### 
+`on_wield = function(attachment_callback_extension, attachment_slot_data)`
+### Parameters
+* attachment_callback_extension
+* attachment_slot_data
+
+***
+
 ## on_unwield
+This callback is triggered when the weapon with the attachment is wielded.
+### 
+`on_unwield = function(attachment_callback_extension, attachment_slot_data)`
+### Parameters
+* attachment_callback_extension
+* attachment_slot_data
+
+***
+
 ## on_perspective_change
-## on_update
+This callback is triggered when the weapon with the attachment is wielded.
+### 
+`on_perspective_change = function(attachment_callback_extension, attachment_slot_data)`
+### Parameters
+* attachment_callback_extension
+* attachment_slot_data
+
+***
+
 ## on_update_item_visibility
+This callback is triggered when the weapon with the attachment is wielded.
+### 
+`on_update = function(attachment_callback_extension, attachment_slot_data, wielded_slot)`
+### Parameters
+* attachment_callback_extension
+* attachment_slot_data
+* wielded_slot
+
+***
+
+## on_update
+This callback is triggered when the weapon with the attachment is wielded.
+### 
+`on_update = function(attachment_callback_extension, attachment_slot_data, dt, t)`
+### Parameters
+* attachment_callback_extension
+* attachment_slot_data
+* dt
+* t
