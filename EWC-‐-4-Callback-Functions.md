@@ -1,11 +1,9 @@
 # Callback functions
 
 ## ui_item_init
-`ui_item_init = function(world, attachment_unit, attachment_data, customization_item)`
-
-***
-
 This is used to initialize effects for attachments in UI context.
+***
+`ui_item_init = function(world, attachment_unit, attachment_data, customization_item)`
 ### Paramaters
 * world `Userdata->World; The world the attachment was spawned in.`
 * attachment_unit `Userdata->Unit; The spawned attachment unit.`
