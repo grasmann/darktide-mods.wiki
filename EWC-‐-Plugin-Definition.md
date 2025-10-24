@@ -1,4 +1,4 @@
-### Plugin Definition
+# Plugin Definition
 
 In order to be loaded an extended weapon customization plugin needs to implement a table with the specific name `extended_weapon_customization_plugin`.
 
