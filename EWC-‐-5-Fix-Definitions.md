@@ -107,7 +107,7 @@ requirements = {
 
 ***
 
-# Example
+# Requirements Example
 
 The autogun receivers and barrels are incompatible without a fix.
 When a braced autogun barrel is combined with a non-braced receiver they don't fit.
@@ -149,6 +149,55 @@ So, we have two fixes here.
     fix = {
         offset = {
             position = vector3_box(0, 0, -.0325),
+            rotation = vector3_box(0, 0, 0),
+            scale = vector3_box(1, 1, 1),
+            node = 1,
+        },
+    },
+},
+```
+
+***
+
+# Attach Example
+
+We want to give the stub revolver a rail depending on it having a reflex sight equipped.
+### 
+So, we have two fixes here.
+* One fix attaches the laspistol rail when a reflex sight is attached.
+* The other fix attaches the ( invisible ) stub revolver rail when NO reflex sight is attached.
+
+```lua
+{attachment_slot = "rail",
+    requirements = {
+        sight = {
+            has = reflex_sights,
+        },
+    },
+    fix = {
+        attach = {
+            rail = "lasgun_pistol_rail_01",
+        },
+        offset = {
+            position = vector3_box(0, -.07, .01),
+            rotation = vector3_box(0, 0, 0),
+            scale = vector3_box(1, 1, 1),
+            node = 1,
+        },
+    },
+},
+{attachment_slot = "rail",
+    requirements = {
+        sight = {
+            missing = reflex_sights,
+        },
+    },
+    fix = {
+        attach = {
+            rail = "stubgun_pistol_rail_off",
+        },
+        offset = {
+            position = vector3_box(0, -.07, .01),
             rotation = vector3_box(0, 0, 0),
             scale = vector3_box(1, 1, 1),
             node = 1,
