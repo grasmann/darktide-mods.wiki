@@ -1,6 +1,12 @@
 # Attachment Definitions
 
-Attachments are defined for specific weapons.
+Attachments are defined for a specific weapons.
+
+## Possible parameters
+
+* replacement_path - required
+* icon_render_unit_rotation_offset
+* icon_render_camera_position_offset
 
 ```lua
 attachment_name = {
