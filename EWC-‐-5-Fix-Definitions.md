@@ -6,21 +6,24 @@ Fixes can:
 * hide parts of attachments.
 * automatically attach or detach attachments
 
+### Required parameters
+* attachment_slot `This is the attachment slot this fix applies to.`
+* fix `The definition of the fix to be applied.`
+
+### Optional parameters
+* requirements `A list of requirements for this fix.`
+
 ```lua
 {
     attachment_slot = my_attachment_slot,
     requirements = {
-        -- Requirement definition
+        -- Requirement definitions
     },
     fix = {
         -- Fix definition
     },
 },
 ```
-
-## Required parameters
-* attachment_slot `This is the attachment slot this fix applies to.`
-* fix `The definition of the fix to be applied.`
 
 ## Fix Definition
 
@@ -34,6 +37,10 @@ fix = {
     },
 },
 ```
+
+### Required parameters
+* attachment_slot `This is the attachment slot this fix applies to.`
+* fix `The definition of the fix to be applied.`
 
 ### Optional parameters
 * only_in_ui `This fix is only applied in UI context.`
