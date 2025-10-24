@@ -4,7 +4,7 @@ Attachments are defined for a specific weapons.
 
 ## Possible parameters
 
-* replacement_path - required
+* replacement_path - _This is the name of the attachment in the master items table. It must be unique._
 * icon_render_unit_rotation_offset
 * icon_render_camera_position_offset
 
