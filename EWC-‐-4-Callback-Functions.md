@@ -1,17 +1,19 @@
 # Callback functions
 
 ## ui_item_init
+This is used to initialize effects for attachments in UI context.
 ### Paramaters
-* world
-* attachment_unit
-* attachment_data
-* customization_item
+* world `Userdata->World; The world the attachment was spawned in.`
+* attachment_unit `Userdata->Unit; The spawned attachment unit.`
+* attachment_data `Table; The attachment data as defined in mod / plugin.`
+* customization_item `Boolean; True if the attachment is originating from the attachment selection grid.`
 ## ui_item_deinit
+This is used to uninitialize effects for attachments in UI context.
 ### Paramaters
-* world
-* attachment_unit
-* attachment_data
-* customization_item
+* world `Userdata->World; The world the attachment was spawned in.`
+* attachment_unit `Userdata->Unit; The spawned attachment unit.`
+* attachment_data `Table; The attachment data as defined in mod / plugin.`
+* customization_item `Boolean; True if the attachment is originating from the attachment selection grid.`
 ## on_impact
 ## on_attack
 ## on_wield
