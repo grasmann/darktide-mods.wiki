@@ -33,9 +33,9 @@ attachment_name = {
 See [Localization](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-018-Localization#custom-selection-groups).
 * flashlight_template `Specify a flashlight template for a flashlight attachment.`
 * flashlight_attachment_slot `Specify a sub-attachment that acts as light source in a flashlight attachment.`
-* detach_attachments
-* validate_attachments
-* validation_default
+* detach_attachments `Detach attachments when this attachment is attached.`
+* validate_attachments `Validate attachments when this attachment is attached.`
+* validation_default `Define this attachment to be used as a default in validation.`
 
 ## Optional callback functions
 * [ui_item_init](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#ui_item_init)
