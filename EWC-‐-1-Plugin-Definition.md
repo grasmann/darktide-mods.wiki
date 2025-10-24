@@ -70,6 +70,62 @@ autogun_p1_m1 = {
 
 ***
 
+## Weapon Attachment Slots
+
+See [Weapon Attachment Slots](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-8-Weapon-Attachment-Slots) for more info.
+
+```lua
+weapon_template_name = {
+    attachment_slot = {
+        -- Attachment slot definition.
+    },
+},
+```
+
+### Attachment Slot Definitions
+
+See [Attachment Slot Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-7-Attachment-Slot-Definitions) for more info.
+
+```lua
+attachment_slot = {
+    parent_slot = parent_slot_name,
+    default_path = master_items_key,
+},
+```
+
+### Example
+
+```lua
+bolter_p1_m1 = {
+    flashlight = {
+        parent_slot = "receiver",
+        default_path = _item_empty_trinket,
+        fix = {
+            offset = {
+                position = vector3_box(.05, .24, .1),
+                rotation = vector3_box(0, 0, 0),
+                scale = vector3_box(1, 1, 1),
+                node = 1,
+            },
+        },
+    },
+    muzzle = {
+        parent_slot = "barrel",
+        default_path = _item_empty_trinket,
+        fix = {
+            offset = {
+                position = vector3_box(0, .13, 0),
+                rotation = vector3_box(0, 0, 0),
+                scale = vector3_box(1.75, 1.75, 1.75),
+                node = 1,
+            },
+        },
+    },
+},
+```
+
+***
+
 ## Weapon Fixes
 
 See [Weapon Fixes](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-6-Weapon-Fixes) for more info.
