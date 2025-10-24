@@ -16,7 +16,7 @@ Attachments are defined for a specific weapon.
 * flashlight_attachment_slot
 
 ## Optional callback functions
-* ui_item_init
+* [ui_item_init](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-4-Callback-Functions#ui_item_init)
 * ui_item_deinit
 * on_impact
 * on_attack
