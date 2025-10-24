@@ -1,1 +1,1 @@
-Welcome to the darktide-mods wiki!
+Welcome to the extended weapon customization wiki!
