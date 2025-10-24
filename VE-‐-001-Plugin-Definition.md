@@ -1,9 +1,9 @@
 # Plugin Definition
 
-In order to be loaded an extended weapon customization plugin needs to implement a table with the specific name `extended_weapon_customization_plugin`.
+In order to be loaded a visible equipment plugin needs to implement a table with the specific name `visible_equipment_plugin`.
 
 ```lua
-mod.extended_weapon_customization_plugin = {
+mod.visible_equipment_plugin= {
     offsets = {
         -- List of weapon offsets.
     },
