@@ -28,6 +28,7 @@ attachment_name = {
 * randomization_requirement
 * alternate_fire_override
 * crosshair_type
+* hide_from_selection
 * custom_selection_group
 * flashlight_template
 * flashlight_attachment_slot
