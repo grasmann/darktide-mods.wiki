@@ -4,9 +4,18 @@ Attachments are defined for a specific weapon.
 
 ```lua
 attachment_name = {
+    -- Master items key of the item
     replacement_path = master_items_key,
+    -- UI icon offset
     icon_render_unit_rotation_offset = {0, 0, 0},
     icon_render_camera_position_offset = {0, 0, 0},
+    -- Callbacks
+    ui_item_init = function(world, attachment_unit, attachment_data, customization_item)
+        -- Do something
+    end,
+    ui_item_deinit = function(world, attachment_unit, attachment_data)
+        -- Do something
+    end,
 },
 ```
 
