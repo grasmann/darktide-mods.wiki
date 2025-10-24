@@ -1,7 +1,7 @@
 # Callback functions
 
 Callback functions can be defined by specific attachments to implement custom mechanics.
-See [laser blades](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua) and [laser pointers](extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer.lua) in base additions plugin.
+See [laser blades](https://github.com/grasmann/darktide-mods/blob/52520af882acd48491a29d2596384ba2a6f44b31/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua) and [laser pointers](https://github.com/grasmann/darktide-mods/blob/52520af882acd48491a29d2596384ba2a6f44b31/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer.lua) in base additions plugin.
 
 ## ui_item_init
 This callback is triggered when the attachment is initialized in UI context.
