@@ -64,7 +64,7 @@ offset = {
 },
 ```
 
-## Optional parameters
+### Optional parameters
 * position `Defaults to Vector3.zero().`
 * rotation `Defaults to Quaternion.identity().`
 * scale `Defaults to Vector3.one().`
@@ -80,7 +80,7 @@ attach = {
 },
 ```
 
-## Required parameters
+### Required parameters
 * attachment_slot `The specified attachment slot will be changed to the specified attachment.`
 
 ***
