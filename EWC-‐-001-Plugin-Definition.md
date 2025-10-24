@@ -5,16 +5,25 @@ In order to be loaded an extended weapon customization plugin needs to implement
 ```lua
 mod.extended_weapon_customization_plugin = {
     attachment_slots = {
-        -- Weapon attachment slots
+        -- List of weapon attachment slots.
     },
     attachments = {
-        -- Weapon attachments
+        -- List of weapon attachments.
     },
     fixes = {
-        -- Weapon fixes
+        -- List of weapon fixes.
     },
     kitbashs = {
-        -- Kitbash list
+        -- List of kitbash definitions.
+    },
+    hide_attachment_slots_in_menu = {
+        -- List of hidden attachment slots.
+    },
+    flashlight_templates = {
+        -- List of flashlight templates.
+    },
+    packages_to_load = {
+        -- List of packages.
     },
 }
 ```
