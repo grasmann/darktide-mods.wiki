@@ -1,4 +1,21 @@
-Welcome to the darktide-mods wiki!
+### Plugin Definition
+
+In order to be loaded an extended weapon customization plugin needs to implement a table with the specific name `extended_weapon_customization_plugin`.
+
+```lua
+mod.extended_weapon_customization_plugin = {
+    attachment_slots = {
+        -- Weapon attachment slots
+    },
+    attachments = {
+        -- Weapon attachments
+    },
+    fixes = {
+        -- Weapon fixes
+    },
+    kitbashs = {},
+}
+```
 
 ### Attachment Definitions
 
@@ -24,21 +41,4 @@ autogun_p1_m1 = {
         },
     },
 },
-```
-
-### Plugin Definition
-
-```lua
-mod.extended_weapon_customization_plugin = {
-    attachment_slots = {
-        -- Weapon attachment slots
-    },
-    attachments = {
-        -- Weapon attachments
-    },
-    fixes = {
-        -- Weapon fixes
-    },
-    kitbashs = {},
-}
 ```
