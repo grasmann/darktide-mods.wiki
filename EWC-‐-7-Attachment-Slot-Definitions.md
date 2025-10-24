@@ -1,8 +1,6 @@
-# Weapon Attachment Slots
+# Attachment Slot Definitions
 
-Custom attachment slots for a weapon are defined in a table with sub-tables for each attachment slot.
-### 
-The attachment slot sub-tables are [Attachment Slot Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-2-Attachment-Definitions).
+Custom attachment slots for a weapon are defined in a table.
 
 ### Required parameters
 * parent_slot `This is the parent attachment slot of this new slot.`
