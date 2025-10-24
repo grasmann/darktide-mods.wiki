@@ -21,21 +21,6 @@ mod.extended_weapon_customization_plugin = {
 
 ***
 
-## Copy for weapon variants
-
-Most weapons have different variants, which are technically different weapons.
-If attachments are supposed to be implemented for all variants you need to copy the tables.
-
-```lua
-local plugin = mod.extended_weapon_customization_plugin
-plugin.attachments.autogun_p2_m2 = table_clone(plugin.attachments.autogun_p2_m1)
-plugin.attachments.autogun_p2_m3 = table_clone(plugin.attachments.autogun_p2_m1)
-plugin.fixes.autogun_p2_m2 = table_clone(plugin.fixes.autogun_p2_m1)
-plugin.fixes.autogun_p2_m3 = table_clone(plugin.fixes.autogun_p2_m1)
-```
-
-***
-
 ## Weapon Attachments
 
 See [Weapon Attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-3-Weapon-Attachments) for more info.
@@ -189,4 +174,19 @@ See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%
         },
     },
 },
+```
+
+***
+
+# Copy for weapon variants
+
+Most weapons have different variants, which are technically different weapons.
+If attachments are supposed to be implemented for all variants you need to copy the tables.
+
+```lua
+local plugin = mod.extended_weapon_customization_plugin
+plugin.attachments.autogun_p2_m2 = table_clone(plugin.attachments.autogun_p2_m1)
+plugin.attachments.autogun_p2_m3 = table_clone(plugin.attachments.autogun_p2_m1)
+plugin.fixes.autogun_p2_m2 = table_clone(plugin.fixes.autogun_p2_m1)
+plugin.fixes.autogun_p2_m3 = table_clone(plugin.fixes.autogun_p2_m1)
 ```
