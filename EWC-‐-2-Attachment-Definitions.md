@@ -13,7 +13,7 @@ attachment_name = {
     ui_item_init = function(world, attachment_unit, attachment_data, customization_item)
         -- Do something
     end,
-    ui_item_deinit = function(world, attachment_unit, attachment_data, customization_item)
+    ui_item_deinit = function(world, attachment_unit, attachment_data)
         -- Do something
     end,
 },
