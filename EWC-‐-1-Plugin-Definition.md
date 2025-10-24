@@ -19,20 +19,7 @@ mod.extended_weapon_customization_plugin = {
 }
 ```
 
-### Attachment Definitions
-
-Attachments are defined for specific weapons.
-See [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-2-Attachment-Definitions) for more info.
-
-```lua
-attachment_name = {
-    replacement_path = master_items_key,
-    icon_render_unit_rotation_offset = {0, 0, 0},
-    icon_render_camera_position_offset = {0, 0, 0},
-},
-```
-
-### Weapon Attachments
+## Weapon Attachments
 
 See [Weapon Attachments](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-3-Weapon-Attachments) for more info.
 
@@ -45,5 +32,17 @@ autogun_p1_m1 = {
             icon_render_camera_position_offset = {-.175, -2, 0},
         },
     },
+},
+```
+
+### Attachment Definitions
+
+See [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-2-Attachment-Definitions) for more info.
+
+```lua
+attachment_name = {
+    replacement_path = master_items_key,
+    icon_render_unit_rotation_offset = {0, 0, 0},
+    icon_render_camera_position_offset = {0, 0, 0},
 },
 ```
