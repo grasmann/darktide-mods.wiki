@@ -27,10 +27,11 @@ Most weapons have different variants, which are technically different weapons.
 If attachments are supposed to be implemented for all variants you need to copy the tables.
 
 ```lua
-mod.extended_weapon_customization_plugin.attachments.autogun_p2_m2 = table_clone(mod.extended_weapon_customization_plugin.attachments.autogun_p2_m1)
-mod.extended_weapon_customization_plugin.attachments.autogun_p2_m3 = table_clone(mod.extended_weapon_customization_plugin.attachments.autogun_p2_m1)
-mod.extended_weapon_customization_plugin.fixes.autogun_p2_m2 = table_clone(mod.extended_weapon_customization_plugin.fixes.autogun_p2_m1)
-mod.extended_weapon_customization_plugin.fixes.autogun_p2_m3 = table_clone(mod.extended_weapon_customization_plugin.fixes.autogun_p2_m1)
+local plugin = mod.extended_weapon_customization_plugin
+plugin.attachments.autogun_p2_m2 = table_clone(plugin.attachments.autogun_p2_m1)
+plugin.attachments.autogun_p2_m3 = table_clone(plugin.attachments.autogun_p2_m1)
+plugin.fixes.autogun_p2_m2 = table_clone(plugin.fixes.autogun_p2_m1)
+plugin.fixes.autogun_p2_m3 = table_clone(plugin.fixes.autogun_p2_m1)
 ```
 
 ***
