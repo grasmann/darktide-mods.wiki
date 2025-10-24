@@ -52,7 +52,7 @@ The ogryn shovel has a few pommels that make up the whole model of the weapon.
 So, if these pommels are equipped we need to unequip the grip and head.
 Likewise if a grip or head is equipped, we want to unequip the exclusive pommel while equipping a normal pommel as a replacement.
 
-See [sapper shovel](extended_weapon_customization/scripts/mods/ewc/weapons/combataxe_p3_m1.lua) or [ogryn shovel](extended_weapon_customization/scripts/mods/ewc/weapons/ogryn_club_p1_m1.lua).
+See [sapper shovel](https://github.com/grasmann/darktide-mods/blob/52520af882acd48491a29d2596384ba2a6f44b31/extended_weapon_customization/scripts/mods/ewc/weapons/combataxe_p3_m1.lua) or [ogryn shovel](https://github.com/grasmann/darktide-mods/blob/52520af882acd48491a29d2596384ba2a6f44b31/extended_weapon_customization/scripts/mods/ewc/weapons/ogryn_club_p1_m1.lua).
 
 ```lua
 pommel = {
