@@ -1,4 +1,4 @@
-# Weapon Fixes
+# Fix Definitions
 
 Fixes can:
 * be used to modify position, rotation and scale of an attachment.
@@ -39,6 +39,19 @@ Fixes can:
 * custom_selection_group
 * flashlight_template
 * flashlight_attachment_slot
+
+# Fix Requirements
+
+```lua
+requirements = {
+    receiver = {
+        has = braced_receivers,
+    },
+    barrel = {
+        missing = braced_barrels,
+    }
+},
+```
 
 ```lua
 {
