@@ -7,7 +7,24 @@ Attachments are defined for a specific weapon.
 * icon_render_unit_rotation_offset `This is the position offset of the attachment when rendered as an icon.`
 * icon_render_camera_position_offset `This is the rotation offset of the attachment when rendered as an icon.`
 
-## Possible parameters
+## Optional parameters
+* randomization_requirement
+* alternate_fire_override
+* crosshair_type
+* custom_selection_group
+* flashlight_template
+* flashlight_attachment_slot
+
+## Optional callback functions
+* ui_item_init
+* ui_item_deinit
+* on_impact
+* on_attack
+* on_wield
+* on_unwield
+* on_perspective_change
+* on_update
+* on_update_item_visibility
 
 ```lua
 attachment_name = {
