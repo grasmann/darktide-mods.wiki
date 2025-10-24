@@ -10,6 +10,8 @@ This callback is triggered when the attachment is initialized in UI context.
 * attachment_data `Table; The attachment data as defined in mod / plugin.`
 * customization_item `Boolean; True if the attachment is originating from the attachment selection grid.`
 
+***
+
 ## ui_item_deinit
 This is used to uninitialize effects for attachments in UI context.
 ### 
@@ -19,6 +21,8 @@ This is used to uninitialize effects for attachments in UI context.
 * attachment_unit `Userdata->Unit; The spawned attachment unit.`
 * attachment_data `Table; The attachment data as defined in mod / plugin.`
 * customization_item `Boolean; True if the attachment is originating from the attachment selection grid.`
+
+***
 
 ## on_impact
 This callback is triggered when the weapon with the attachment is damaging an enemy.
