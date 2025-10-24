@@ -25,14 +25,14 @@ attachment_name = {
 * icon_render_camera_position_offset `This is the rotation offset of the attachment when rendered as an icon.`
 
 ## Optional parameters
-* randomization_requirement
-* alternate_fire_override
-* crosshair_type
+* randomization_requirement `Boolean game option to control wether this attachment can be used by randomized weapons.`
+* alternate_fire_override `Overwrite the aiming animation of the weapon / make braced non-braced and vice versa.`
+* crosshair_type `Overwrite the crosshair type of the weapon.`
 * hide_from_selection `When set to true the attachment is hidden from selection in the customization menu.`
 * custom_selection_group `Specify a custom selection group for the customization menu.`
 See [Localization](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-018-Localization#custom-selection-groups).
-* flashlight_template
-* flashlight_attachment_slot
+* flashlight_template `Specify a flashlight template for a flashlight attachment.`
+* flashlight_attachment_slot `Specify a sub-attachment that acts as light source in a flashlight attachment.`
 * detach_attachments
 * validate_attachments
 * validation_default
