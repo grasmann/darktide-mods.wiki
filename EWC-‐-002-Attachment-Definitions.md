@@ -31,8 +31,9 @@ attachment_name = {
 * hide_from_selection `When set to true the attachment is hidden from selection in the customization menu.`
 * custom_selection_group `Specify a custom selection group for the customization menu.`
 See [Localization](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-018-Localization#custom-selection-groups).
+### 
 * flashlight_template `Specify a flashlight template for a flashlight attachment.` See [Flashlight templates](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-010-Flashlight-templates#flashlight-templates)
-* flashlight_attachment_slot `Specify a sub-attachment that acts as light source in a flashlight attachment.`
+* flashlight_attachment_slot `Specify a sub-attachment that acts as light source in a flashlight attachment.` See [Flashlights](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-009-Flashlights#flashlights)
 * detach_attachments `Detach attachments when this attachment is attached.`
 * validate_attachments `Validate attachments when this attachment is attached.`
 * validation_default `Define this attachment to be used as a default in validation.`
