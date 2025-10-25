@@ -1,6 +1,7 @@
 # Flashlights
 
 Flashlight attachment definitions support some additional parameters other attachments don't support.
+## 
 See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions#attachment-definitions)
 
 ```lua
