@@ -2,9 +2,7 @@
 
 ## Flashlight template definition
 
-Original flashlight templates and flicker templates can be found in the original game file:
-### 
-`scripts/settings/equipment/flashlight_templates.lua`
+Original flashlight templates and flicker templates can be found in the original game file: `scripts/settings/equipment/flashlight_templates.lua`
 
 ```lua
 flashlight_template_name = {
