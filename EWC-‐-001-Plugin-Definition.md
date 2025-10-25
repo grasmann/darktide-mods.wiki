@@ -185,6 +185,10 @@ See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%
 },
 ```
 
+## Flashlight templates
+
+See: [Flashlight templates](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-010-Flashlight-templates#flashlight-templates)
+
 ***
 
 # Copy for weapon variants
