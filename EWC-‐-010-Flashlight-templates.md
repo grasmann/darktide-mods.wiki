@@ -1,5 +1,24 @@
 # Flashlight templates
 
+## Loading flashlight templates
+
+Flashlight templates have their own table in the plugin table.
+
+```lua
+mod.extended_weapon_customization_plugin = {
+    attachments = {
+        -- List of weapon attachments.
+    },
+    fixes = {
+        -- List of weapon fixes.
+    },
+    -- [...]
+    flashlight_templates = {
+        -- List of flashlight templates.
+    },
+}
+```
+
 ## Flashlight template definition
 
 Original flashlight templates and flicker templates can be found in the original game file: `scripts/settings/equipment/flashlight_templates.lua`
