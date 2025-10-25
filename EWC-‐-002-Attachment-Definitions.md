@@ -40,14 +40,12 @@ See [Localization](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-
 ## Optional callback functions
 * [ui_item_init](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#ui_item_init)
 * [ui_item_deinit](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#ui_item_deinit)
-### 
 * [on_impact](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#on_impact)
 * [on_attack](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#on_attack)
 * [on_wield](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#on_wield)
 * [on_unwield](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#on_unwield)
 * [on_perspective_change](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#on_perspective_change)
 * [on_update_item_visibility](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#on_update_item_visibility)
-### 
 * [on_update](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Callback-Functions#on_update)
 
 ***
