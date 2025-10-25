@@ -2,7 +2,8 @@
 
 ## Game files
 
-`scripts\mods\ewc\patches\alternate_fire.lua` ###
+`scripts\mods\ewc\patches\alternate_fire.lua`
+###
 `scripts/ui/hud/elements/crosshair/hud_element_crosshair_settings.lua`
 
 ## Sight attachment definition
