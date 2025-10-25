@@ -1,5 +1,64 @@
 # Flashlight templates
 
+## Flashlight template definition
+
+Original flashlight templates and flicker templates can be found in the original game file:
+### 
+`scripts/settings/equipment/flashlight_templates.lua`
+
+```lua
+flashlight_template_name = {
+    light = {
+        first_person = {
+            -- Original template parameters
+            cast_shadows = true,
+            color_temperature = 7300,
+            ies_profile = "content/environment/ies_profiles/narrow/flashlight_custom_01",
+            intensity = 2,
+            spot_reflector = false,
+            volumetric_intensity = 0.1,
+            spot_angle = {
+                max = 1.3,
+                min = 0,
+            },
+            falloff = {
+                far = 70,
+                near = 0,
+            },
+            -- Optional custom color filter R G B
+            -- 1, 0, 0 for red
+            color_filter = vector3_box(1, 0, 0),
+        },
+        third_person = {
+            -- Original template parameters
+            cast_shadows = true,
+            color_temperature = 7000,
+            ies_profile = "content/environment/ies_profiles/narrow/flashlight_custom_01",
+            intensity = 2,
+            spot_reflector = false,
+            volumetric_intensity = 0.6,
+            spot_angle = {
+                max = 0.9,
+                min = 0,
+            },
+            falloff = {
+                far = 30,
+                near = 0,
+            },
+            -- Optional custom color filter R G B
+            -- 1, 0, 0 for red
+            color_filter = vector3_box(1, 0, 0),
+        },
+    },
+    -- In extended weapon customization context flicker can be a string.
+    -- Extended weapon customization will try to pull the original flicker template.
+    -- It can also be a table defining a custom flicker template.
+    flicker = "led_flicker",
+},
+```
+
+## Example of original flashlight template
+
 ```lua
 flashlight_templates.default = {
     light = {
