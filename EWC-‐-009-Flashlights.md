@@ -31,5 +31,5 @@ flashlight_name = {
 See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions#attachment-definitions)
 
 ## Optional parameters
-* randomization_requirement `Boolean game option to control wether this attachment can be used by randomized weapons.`
-* alternate_fire_override `Overwrite the aiming animation of the weapon / make braced non-braced and vice versa.`
+* flashlight_template `Specify a flashlight template for a flashlight attachment.`
+* flashlight_attachment_slot `Specify a sub-attachment that acts as light source in a flashlight attachment.`
