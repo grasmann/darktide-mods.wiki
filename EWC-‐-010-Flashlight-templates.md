@@ -14,7 +14,7 @@ mod.extended_weapon_customization_plugin = {
     },
     -- [...]
     flashlight_templates = {
-        -- List of flashlight templates.
+        -- List of flashlight template definitions.
     },
 }
 ```
