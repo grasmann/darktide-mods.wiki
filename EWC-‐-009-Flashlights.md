@@ -1,6 +1,7 @@
 # Flashlights
 
-Flashlights support some additional parameters other attachments don't support.
+Flashlight attachment definitions support some additional parameters other attachments don't support.
+See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions#attachment-definitions)
 
 ```lua
 flashlight_name = {
@@ -25,6 +26,8 @@ flashlight_name = {
 * replacement_path `This is the name of the attachment in the master items table. It must be unique.`
 * icon_render_unit_rotation_offset `This is the position offset of the attachment when rendered as an icon.`
 * icon_render_camera_position_offset `This is the rotation offset of the attachment when rendered as an icon.`
+
+See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions#attachment-definitions)
 
 ## Optional parameters
 * randomization_requirement `Boolean game option to control wether this attachment can be used by randomized weapons.`
