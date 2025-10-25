@@ -1,5 +1,10 @@
 # Sights
 
+## Game files
+
+`scripts\mods\ewc\patches\alternate_fire.lua`
+`scripts/ui/hud/elements/crosshair/hud_element_crosshair_settings.lua`
+
 ## Sight attachment definition
 
 Sight attachment definitions support some additional parameters other attachments don't support.
@@ -19,7 +24,7 @@ sight_name = {
     alternate_fire_override = "ironsight",
     -- This overwrites the crosshair
     -- More info on crosshairs can be found in game file
-    -- scripts/ui/hud/elements/crosshair/hud_element_crosshair_settings
+    -- scripts/ui/hud/elements/crosshair/hud_element_crosshair_settings.lua
     crosshair_type = "dot",
 },
 ```
