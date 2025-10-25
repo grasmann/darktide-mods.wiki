@@ -1,5 +1,9 @@
 # Flashlight templates
 
+## Game files
+
+`scripts/settings/equipment/flashlight_templates.lua`
+
 ## Loading flashlight templates
 
 Flashlight templates have their own table in the plugin table.
