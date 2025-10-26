@@ -8,6 +8,44 @@ Sight offsets are defined in the form of fixes for specific weapons.
 {
     attachment_slot = "sight_offset",
     requirements = {
+        -- Requirement definition.
+    },
+    fix = {
+        offset = {
+            -- Offset definition.
+        },
+    },
+},
+```
+
+### Required parameters
+* attachment_slot `This is the attachment slot this fix applies to.`
+* fix `The definition of the fix to be applied.`
+
+### Optional parameters
+* requirements `A list of requirements for this fix.`
+
+## Fix.Offset
+
+Offset defines relative position and rotation of the weapon when aiming.
+
+```lua
+offset = {
+    position = vector3_box(0, 0, .0325),
+    rotation = vector3_box(0, 0, 0),
+},
+```
+
+### Optional parameters
+* position `Defaults to Vector3.zero().`
+* rotation `Defaults to Quaternion.identity().`
+
+## Example of scope sight offset
+
+```lua
+{
+    attachment_slot = "sight_offset",
+    requirements = {
         sight = {
             has = scopes,
         },
@@ -26,10 +64,3 @@ Sight offsets are defined in the form of fixes for specific weapons.
     },
 },
 ```
-
-### Required parameters
-* attachment_slot `This is the attachment slot this fix applies to.`
-* fix `The definition of the fix to be applied.`
-
-### Optional parameters
-* requirements `A list of requirements for this fix.`
