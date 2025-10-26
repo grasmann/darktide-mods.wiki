@@ -31,14 +31,24 @@ Offset defines relative position and rotation of the weapon when aiming.
 
 ```lua
 offset = {
+    -- Position and rotation offsets.
     position = vector3_box(0, 0, .0325),
     rotation = vector3_box(0, 0, 0),
+    -- Fov on weapon to achieve zoom effect for scopes.
+    custom_fov = 32.5,
+    -- Shrink down sight along direction of weapon when aiming.
+    aim_scale = .5,
+    -- Fov in world to achieve zoom effect for scopes.
+    fov = 25,
 },
 ```
 
 ### Optional parameters
 * position `Defaults to Vector3.zero().`
 * rotation `Defaults to Quaternion.identity().`
+* custom_fov `Overwrites weapon fov value for zoom effects.`
+* aim_scale `Change scale of sight along direction of weapon when aiming.`
+* fov `Change fov in world when aiming.`
 
 ## Example of scope sight offset
 
