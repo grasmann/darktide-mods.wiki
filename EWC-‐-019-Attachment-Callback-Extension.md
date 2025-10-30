@@ -32,7 +32,10 @@ Each attachment unit exists as first person adn third person version.
 ## Custom functionality Script
 
 Because the attachment in question is probably gonna be implemented for multiple weapons, I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks.
+### 
 So, that the corresponding functions can be called from each attachment definition instead of having the same code everywhere.
+### 
+A simple script that returns the needed functions is the easiest solution.
 
 ```lua
 
