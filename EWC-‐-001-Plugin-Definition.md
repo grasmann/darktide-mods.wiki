@@ -187,6 +187,10 @@ See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%
 
 ## Kitbash
 
+Kitbash items are completely custom attachments with their own attachment structure.
+
+### Kitbash definitions
+
 ```lua
 local _item = "content/items/weapons/player"
 local _item_ranged = _item.."/ranged"
