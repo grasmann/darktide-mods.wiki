@@ -1,14 +1,5 @@
 # Attachment Callback Extension
 
-## Mod files
-
-### Laser blades
-[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser_power_sword_p1_human.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser_power_sword_p1_human.lua)
-[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua)
-### Laser pointers
-[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer_human.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer_human.lua)
-[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer.lua)
-
 ## Properties
 
 ### Variables
@@ -106,3 +97,12 @@ attachment_name = {
     -- [...]
 },
 ```
+
+# Examples in base additions plugin
+
+## Laser blades
+[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser_power_sword_p1_human.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser_power_sword_p1_human.lua)
+[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua)
+## Laser pointers
+[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer_human.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer_human.lua)
+[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer.lua)
