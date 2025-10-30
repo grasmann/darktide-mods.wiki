@@ -27,7 +27,7 @@ Each attachment unit exists as first person adn third person version.
 ### Parameters
 * attachment_slot `String; The attachment slot the unit is attached in.`
 
-### Example
+# Example
 
 This function is part of the laser blade functionality in base additions plugin.
 
