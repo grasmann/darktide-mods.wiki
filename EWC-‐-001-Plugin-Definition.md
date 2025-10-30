@@ -187,6 +187,18 @@ See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%
 
 ## Kitbash
 
+```lua
+kitbashs = {
+    -- List of kitbash definitions.
+    [_item_ranged.."/some_group/attachment_name"] = {
+        -- [...]
+    },
+    [_item_ranged.."/some_group/other_attachment_name"] = {
+        -- [...]
+    },
+},
+```
+
 See [Kitbash Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-021-Kitbash-Definitions) and [Kitbash Attachment Structure](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-022-Kitbash-Attachment-Structure)
 
 ***
