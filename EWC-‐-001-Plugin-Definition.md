@@ -188,6 +188,10 @@ See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%
 ## Kitbash
 
 ```lua
+local _item = "content/items/weapons/player"
+local _item_ranged = _item.."/ranged"
+local _item_melee = _item.."/melee"
+
 kitbashs = {
     -- List of kitbash definitions.
     [_item_ranged.."/some_group/attachment_name"] = {
