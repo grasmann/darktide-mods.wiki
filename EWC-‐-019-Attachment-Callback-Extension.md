@@ -33,14 +33,16 @@ This function is part of the laser blade functionality in base additions plugin.
 
 ```lua
 local function attack_blade(attachment_callback_extension, attachment_slot_data, hit_units, optional_no_sound)
-
+    -- Custom stuff
     local no_sound = not not optional_no_sound
+    -- Attachment info
     local attachment_slot = attachment_slot_data.attachment_slot
     local attachment_unit = attachment_callback_extension:current_attachment_unit(attachment_slot)
+    -- Check that item with attachment is wielded
     if attachment_callback_extension.wielded_slot == attachment_slot_data.slot_name then
-
+        -- Check if attachment unit is valid
         if attachment_unit and unit_alive(attachment_unit) then
-
+            -- Functionality
             local attachment_data = attachment_slot_data.attachment_data
             local fire_node = attachment_data.fire_node or 1
             play_sound_effect(SWING_SOUND, attachment_callback_extension.unit, attachment_unit, fire_node, no_sound)
