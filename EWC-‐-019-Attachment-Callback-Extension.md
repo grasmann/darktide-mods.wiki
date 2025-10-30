@@ -21,6 +21,7 @@
 
 ## current_attachment_unit
 Returns the current attachment unit of the specified slot based on first person mode.
+### 
 Each attachment unit exists as first person and third person version.
 ### 
 `attachment_unit = attachment_callback_extension:current_attachment_unit(attachment_slot)`
@@ -31,7 +32,9 @@ Each attachment unit exists as first person and third person version.
 
 ## Custom functionality Script
 
-Because the attachment in question is probably gonna be implemented for multiple weapons, I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks.
+Because the attachment in question is probably gonna be implemented for multiple weapons.
+### 
+I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks.
 ### 
 See: [Attachment Slot Data](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-020-Attachment-Slot-Data) and [Attachment Callbacks](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Attachment-Callbacks)
 ### 
