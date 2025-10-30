@@ -1,5 +1,9 @@
 # Attachment Callback Extension
 
+## Mod files
+
+[extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua](https://github.com/grasmann/darktide-mods/blob/main/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua)
+
 ## Properties
 
 ### Variables
