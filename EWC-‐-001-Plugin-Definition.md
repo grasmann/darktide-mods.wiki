@@ -185,6 +185,12 @@ See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%
 },
 ```
 
+## Kitbash
+
+See [Kitbash Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-021-Kitbash-Definitions) and [Kitbash Attachment Structure](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-022-Kitbash-Attachment-Structure)
+
+***
+
 ## Flashlight templates
 
 ```lua
