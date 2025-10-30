@@ -31,7 +31,7 @@ Each attachment unit exists as first person adn third person version.
 
 ## Attachment definition
 
-Attachment callbacks are defined in the attachment definition. See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions)
+Attachment callbacks are defined in the attachment definition. See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions) and [Attachment Callbacks](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Attachment-Callbacks)
 
 ```lua
 local my_functions = mod:io_dofile("your_plugin/scripts/mods/your_plugin/some/path")
@@ -52,7 +52,7 @@ attachment_name = {
 
 ## Callback function
 
-This function is part of the laser blade functionality in base additions plugin. See: [Attachment Callbacks](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Attachment-Callbacks)
+This function is part of the laser blade functionality in base additions plugin. See: [Attachment Slot Data](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-020-Attachment-Slot-Data)
 
 ```lua
 local function attack_blade(attachment_callback_extension, attachment_slot_data, hit_units, optional_no_sound)
