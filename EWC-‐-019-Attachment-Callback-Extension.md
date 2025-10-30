@@ -31,13 +31,11 @@ Each attachment unit exists as first person adn third person version.
 
 ## Custom functionality Script
 
-Because the attachment in question is probably gonna be implemented for multiple weapons, I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks.
+Because the attachment in question is probably gonna be implemented for multiple weapons, I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks. See: [Attachment Slot Data](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-020-Attachment-Slot-Data) and [Attachment Callbacks](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Attachment-Callbacks)
 ### 
 So, that the corresponding functions can be called from each attachment definition instead of having the same code everywhere.
 ### 
 A simple script that returns the needed functions is the easiest solution.
-
-This function is part of the laser blade functionality in base additions plugin. See: [Attachment Slot Data](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-020-Attachment-Slot-Data)
 
 ```lua
 
