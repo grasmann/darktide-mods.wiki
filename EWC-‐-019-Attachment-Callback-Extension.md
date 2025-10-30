@@ -29,6 +29,34 @@ Each attachment unit exists as first person adn third person version.
 
 # Example
 
+## Custom functionality Script
+
+I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks.
+
+```lua
+
+-- [...]
+
+local function attack_blade(attachment_callback_extension, attachment_slot_data, hit_units, optional_no_sound)
+
+    local no_sound = not not optional_no_sound
+    local attachment_unit = attachment_callback_extension:current_attachment_unit(attachment_slot_data.attachment_slot)
+    if attachment_callback_extension.wielded_slot == attachment_slot_data.slot_name and attachment_unit and unit_alive(attachment_unit) then
+
+        local attachment_data = attachment_slot_data.attachment_data
+        local fire_node = attachment_data.fire_node or 1
+        play_sound_effect(SWING_SOUND, attachment_callback_extension.unit, attachment_unit, fire_node, no_sound)
+
+    end
+end
+
+return {
+    -- [...]
+    attack_blade = attack_blade,
+    -- [...]
+}
+```
+
 ## Attachment definition
 
 Attachment callbacks are defined in the attachment definition. See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions) and [Attachment Callbacks](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Attachment-Callbacks)
