@@ -35,7 +35,37 @@ mod.extended_weapon_customization_plugin = {
 }
 ```
 
+## Simple definition
+
+When a simple definition ( without `is_full_item` ) is provided extended weapon customization clones item `content/items/weapons/player/trinkets/unused_trinket` from the master item table and merges the new item with the provided table.
+
+```lua
+[_item_ranged.."/some_group/attachment_name"] = {
+    attachments = {
+        sub_attachment = {
+            item = _item_ranged.."/magazines/autogun_rifle_magazine_01",
+            fix = {
+                offset = {
+                    node = 1,
+                    position = vector3_box(0, 0, 0),
+                    rotation = vector3_box(0, 0, 0),
+                    scale = vector3_box(1, 1, 1),
+                },
+            },
+            children = {},
+        },
+    },
+    display_name = "loc_scope_01",
+    description = "loc_description_scope_01",
+    attach_node = "ap_magazine_01",
+    name = _item_ranged.."/some_group/attachment_name",
+},
+```
+
 ## Full item definition
+
+A full item definition ( with `is_full_item` ) should contain all values needed for the item.
+It's a good idea to find a similar attachment in a master items dump to copy values from.
 
 ```lua
 local _item = "content/items/weapons/player"
