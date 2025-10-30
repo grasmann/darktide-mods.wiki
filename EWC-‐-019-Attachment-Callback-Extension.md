@@ -21,7 +21,7 @@
 
 ## current_attachment_unit
 Returns the current attachment unit of the specified slot based on first person mode.
-Each attachment unit exists as first person adn third person version.
+Each attachment unit exists as first person and third person version.
 ### 
 `attachment_unit = attachment_callback_extension:current_attachment_unit(attachment_slot)`
 ### Parameters
