@@ -47,7 +47,7 @@ local mod = get_mod("your_plugin")
 
 mod:add_global_localize_strings({
     loc_my_attachment_name = {
-        en = "My Slot",
+        en = "My Attachment",
     },
 })
 ```
