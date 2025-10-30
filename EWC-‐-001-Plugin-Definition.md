@@ -213,6 +213,10 @@ See [Kitbash Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2
 
 ## Flashlight templates
 
+Flashlight templates describe the settings of a weapon attached light source.
+
+### Flashlight template definitions
+
 ```lua
 flashlight_templates = {
     template_name = {
