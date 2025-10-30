@@ -187,6 +187,17 @@ See [Fix Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%
 
 ## Flashlight templates
 
+```lua
+flashlight_templates = {
+    template_name = {
+        -- Template
+    },
+    other_template_name = {
+        -- Other template
+    },
+},
+```
+
 See: [Flashlight templates](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-010-Flashlight-templates#flashlight-templates)
 
 ***
