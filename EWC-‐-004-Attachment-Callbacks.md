@@ -11,7 +11,7 @@ This callback is triggered when the attachment is initialized in UI context.
 ### Parameters
 * world `Userdata->World; The world the attachment was spawned in.`
 * attachment_unit `Userdata->Unit; The spawned attachment unit.`
-* attachment_data `Table; The attachment data as defined in mod / plugin.`
+* attachment_data `Table; The attachment data as defined in mod / plugin.` See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions)
 * customization_item `Boolean; True if the attachment is originating from the attachment selection grid.`
 
 ***
@@ -23,7 +23,7 @@ This callback is triggered when the attachment is uninitialized in UI context.
 ### Parameters
 * world `Userdata->World; The world the attachment was spawned in.`
 * attachment_unit `Userdata->Unit; The spawned attachment unit.`
-* attachment_data `Table; The attachment data as defined in mod / plugin.`
+* attachment_data `Table; The attachment data as defined in mod / plugin.` See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions)
 
 ***
 
