@@ -41,10 +41,14 @@ When a simple definition ( without `is_full_item` ) is provided extended weapon 
 
 ```lua
 [_item_ranged.."/some_group/attachment_name"] = {
+    -- Overwrite attachment structure
     attachments = {
-        sub_attachment = {
+        -- Define a sub attachment slot
+        sub_attachment_slot = {
             item = _item_ranged.."/magazines/autogun_rifle_magazine_01",
+            -- Integrated fix
             fix = {
+                -- Fix offset
                 offset = {
                     node = 1,
                     position = vector3_box(0, 0, 0),
@@ -52,13 +56,16 @@ When a simple definition ( without `is_full_item` ) is provided extended weapon 
                     scale = vector3_box(1, 1, 1),
                 },
             },
+            -- Sub-attachments
             children = {},
         },
     },
+    -- Overwrite name, needed for attachment to work.
+    name = _item_ranged.."/some_group/attachment_name",
+    -- Overwrite other values, recommended to set.
     display_name = "loc_scope_01",
     description = "loc_description_scope_01",
     attach_node = "ap_magazine_01",
-    name = _item_ranged.."/some_group/attachment_name",
 },
 ```
 
