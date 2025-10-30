@@ -1,6 +1,6 @@
-# Callback functions
+# Attachment Callbacks
 
-Callback functions can be defined by specific attachments to implement custom mechanics.
+Attachment Callbacks can be defined by specific attachments to implement custom mechanics.
 ### 
 See [laser blades](https://github.com/grasmann/darktide-mods/blob/52520af882acd48491a29d2596384ba2a6f44b31/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/blade_laser.lua) and [laser pointers](https://github.com/grasmann/darktide-mods/blob/52520af882acd48491a29d2596384ba2a6f44b31/extended_weapon_customization_base_additions/scripts/mods/ewc_ba/attachments/laser_pointer.lua) in base additions plugin.
 
@@ -26,6 +26,8 @@ This callback is triggered when the attachment is uninitialized in UI context.
 * attachment_data `Table; The attachment data as defined in mod / plugin.`
 
 ***
+
+The following callbacks are triggered by the attachment_callback_extension.
 
 ## on_impact
 This callback is triggered when the weapon with the attachment is damaging an enemy.
