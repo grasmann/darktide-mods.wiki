@@ -53,8 +53,10 @@ local function attack_blade(attachment_callback_extension, attachment_slot_data,
     local attachment_slot = attachment_slot_data.attachment_slot
     local attachment_unit = attachment_callback_extension:current_attachment_unit(attachment_slot)
     -- Check that item with attachment is wielded
+    -- It might make sense to trigger callbacks for unwielded weapons
     if attachment_callback_extension.wielded_slot == attachment_slot_data.slot_name then
         -- Check if attachment unit is valid
+        -- It might make sense to not use the unit
         if attachment_unit and unit_alive(attachment_unit) then
             -- Functionality
             local attachment_data = attachment_slot_data.attachment_data
