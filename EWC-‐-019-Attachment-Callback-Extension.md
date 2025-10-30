@@ -29,6 +29,27 @@ Each attachment unit exists as first person adn third person version.
 
 # Example
 
+## Attachment definition
+
+```lua
+local my_functions = mod:io_dofile("your_plugin/scripts/mods/your_plugin/some/path")
+
+attachment_name = {
+    -- Master items key of the item
+    replacement_path = _item_melee.."/some_group/attachment_name",
+    -- UI icon offset
+    icon_render_unit_rotation_offset = {90, 30, 0},
+    icon_render_camera_position_offset = {-.025, -2.5, .7},
+    -- [...]
+    on_attack = function(attachment_callback_extension, attachment_slot_data, hit_units)
+        my_functions.attack_blade(attachment_callback_extension, attachment_slot_data, hit_units)
+    end,
+    -- [...]
+},
+```
+
+## Callback function
+
 This function is part of the laser blade functionality in base additions plugin.
 
 ```lua
