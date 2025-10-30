@@ -1,5 +1,8 @@
 # Attachment Callback Extension
 
+The attachment callback extension is added to each player unit.
+It triggers callbacks that attachments in the weapons define.
+
 ## Properties
 
 ### Variables
