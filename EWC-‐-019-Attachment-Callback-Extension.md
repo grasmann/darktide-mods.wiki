@@ -20,9 +20,9 @@ It triggers callbacks that attachments in the weapons define.
 * alternate_fire_component `The alternate fire component of the player unit.`
 * movement_state_component `The movement state component of the player unit.`
 
-# Functions
+## Functions
 
-## current_attachment_unit
+### current_attachment_unit
 Returns the current attachment unit of the specified slot based on first person mode.
 ### 
 Each attachment unit exists as first person and third person version.
