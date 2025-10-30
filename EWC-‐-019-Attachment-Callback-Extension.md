@@ -31,7 +31,8 @@ Each attachment unit exists as first person adn third person version.
 
 ## Custom functionality Script
 
-I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks.
+Because the attachment in question is probably gonna be implemented for multiple weapons, I recommend creating a dedicated script for the implemented functionality driven by attachment callbacks.
+So, that the corresponding functions can be called from each attachment definition instead of having the same code everywhere.
 
 ```lua
 
@@ -62,6 +63,7 @@ return {
 Attachment callbacks are defined in the attachment definition. See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions) and [Attachment Callbacks](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-004-Attachment-Callbacks)
 
 ```lua
+-- Import custom functionality script
 local my_functions = mod:io_dofile("your_plugin/scripts/mods/your_plugin/some/path")
 
 attachment_name = {
@@ -72,6 +74,7 @@ attachment_name = {
     icon_render_camera_position_offset = {-.025, -2.5, .7},
     -- [...]
     on_attack = function(attachment_callback_extension, attachment_slot_data, hit_units)
+        -- Relay attachment callback to custom functionality script
         my_functions.attack_blade(attachment_callback_extension, attachment_slot_data, hit_units)
     end,
     -- [...]
