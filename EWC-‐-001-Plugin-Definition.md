@@ -45,6 +45,7 @@ weapon_template_name = {
 ### Attachment Definitions
 
 See [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions) for more info.
+See [Master Items Dump](https://github.com/grasmann/darktide-mods/blob/main/master_items.json)
 
 ```lua
 attachment_name = {
