@@ -6,6 +6,8 @@ Kitbash items are not defined for any specific weapon, and can be implemented in
 
 Kitbash items are created on game start and injected into the master items table of the game.
 
+See [Master Items Dump](https://github.com/grasmann/darktide-mods/blob/main/master_items.json) for more info.
+
 ## Implementation
 
 A list of kitbash items can be defined in the plugin table.
