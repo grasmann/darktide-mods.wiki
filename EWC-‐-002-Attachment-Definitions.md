@@ -1,6 +1,8 @@
 # Attachment Definitions
 
 Attachments are defined in a table with various parameters.
+###
+See [Master Items Dump](https://github.com/grasmann/darktide-mods/blob/main/master_items.json) for more info.
 
 ```lua
 attachment_name = {
