@@ -27,7 +27,7 @@ attachment_name = {
 * icon_render_camera_position_offset `This is the rotation offset of the attachment when rendered as an icon.`
 
 ## Optional parameters
-* alternate_fire_override `Overwrite the aiming animation of the weapon / make braced non-braced and vice versa.` See: [Sights](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-011-Sights#sights)
+* alternate_fire `Overwrite the aiming animation of the weapon / make braced non-braced and vice versa.` See: [Sights](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-011-Sights#sights)
 * crosshair_type `Overwrite the crosshair type of the weapon.` See: [Sights](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-011-Sights#sights)
 * randomization_requirement `Boolean game option controls if attachment can be used by randomized weapons.`
 * hide_from_selection `When set to true the attachment is hidden from selection in the customization menu.`
