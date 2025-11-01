@@ -25,6 +25,9 @@ mod.extended_weapon_customization_plugin = {
     packages_to_load = {
         -- List of packages.
     },
+    gibbing_settings = {
+        -- List of damage type gibbing settings
+    },
 }
 ```
 
