@@ -22,7 +22,7 @@ sight_name = {
     -- This overwrites aim animations
     -- More info can be found in mod file
     -- scripts\mods\ewc\patches\alternate_fire.lua
-    alternate_fire_override = "ironsight",
+    alternate_fire = "ironsight",
     -- This overwrites the crosshair
     -- More info on crosshairs can be found in game file
     -- scripts/ui/hud/elements/crosshair/hud_element_crosshair_settings.lua
@@ -38,5 +38,5 @@ sight_name = {
 See: [Attachment Definitions](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-002-Attachment-Definitions#attachment-definitions)
 
 ## Optional parameters
-* alternate_fire_override `Overwrite the aiming animation of the weapon / make braced non-braced and vice versa.`
+* alternate_fire `Overwrite the aiming animation of the weapon / make braced non-braced and vice versa.`
 * crosshair_type `Overwrite the crosshair type of the weapon. Also possible with non-sight attachments.`
