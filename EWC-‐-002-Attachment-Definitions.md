@@ -29,6 +29,7 @@ attachment_name = {
 ## Optional parameters
 * alternate_fire `Overwrite the aiming animation of the weapon / make braced non-braced and vice versa.` See: [Sights](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-011-Sights#sights)
 * crosshair_type `Overwrite the crosshair type of the weapon.` See: [Sights](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-011-Sights#sights)
+* damage_type `Overwrite the damage type of the weapon.` See: [Damage Type Definition](https://github.com/grasmann/darktide-mods/wiki/EWC-%E2%80%90-023-Damage-Type-Definition)
 * randomization_requirement `Boolean game option controls if attachment can be used by randomized weapons.`
 * hide_from_selection `When set to true the attachment is hidden from selection in the customization menu.`
 * custom_selection_group `Specify a custom selection group for the customization menu.`
