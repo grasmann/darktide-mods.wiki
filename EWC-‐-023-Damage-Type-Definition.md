@@ -11,6 +11,8 @@ See: [Weapon Templates](https://github.com/Aussiemon/Darktide-Source-Code/tree/m
 
 Player line effects: [player_line_effects](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/settings/effects/player_line_effects.lua)
 
+Gibbing settings: [gibbing_settings](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/settings/gibbing/gibbing_settings.lua)
+
 ## Example
 
 ```lua
