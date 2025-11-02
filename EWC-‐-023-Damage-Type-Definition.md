@@ -22,24 +22,26 @@ local LineEffects = mod:original_require("scripts/settings/effects/line_effects"
 local gibbing_types = GibbingSettings.gibbing_types
 local gibbing_power = GibbingSettings.gibbing_power
 
-metal_crushing_heavy = {
-    gibbing_type = gibbing_types.crushing,
-    gibbing_power = gibbing_power.infinite,
-},
-laser = {
-    -- Gibbing settings
-    gibbing_type = gibbing_types.laser,
-    gibbing_power = gibbing_power.infinite,
-    -- Line effect
-    line_effect = LineEffects.lasbeam,
-    -- Sounds
-    play_ranged_shooting = "wwise/events/weapon/play_lasgun_p3_m2_fire_auto",
-    stop_ranged_shooting = "wwise/events/weapon/stop_lasgun_p3_m2_fire_auto",
-    ranged_pre_loop_shot = "wwise/events/weapon/play_lasgun_p3_m3_fire_single",
-    -- Muzzle flash
-    muzzle_flash = "content/fx/particles/weapons/rifles/lasgun/lasgun_muzzle_elysian",
-    muzzle_flash_crit = "content/fx/particles/weapons/rifles/lasgun/lasgun_muzzle_elysian",
-},
+damage_types = {
+    metal_crushing_heavy = {
+        gibbing_type = gibbing_types.crushing,
+        gibbing_power = gibbing_power.infinite,
+    },
+    laser = {
+        -- Gibbing settings
+        gibbing_type = gibbing_types.laser,
+        gibbing_power = gibbing_power.infinite,
+        -- Line effect
+        line_effect = LineEffects.lasbeam,
+        -- Sounds
+        play_ranged_shooting = "wwise/events/weapon/play_lasgun_p3_m2_fire_auto",
+        stop_ranged_shooting = "wwise/events/weapon/stop_lasgun_p3_m2_fire_auto",
+        ranged_pre_loop_shot = "wwise/events/weapon/play_lasgun_p3_m3_fire_single",
+        -- Muzzle flash
+        muzzle_flash = "content/fx/particles/weapons/rifles/lasgun/lasgun_muzzle_elysian",
+        muzzle_flash_crit = "content/fx/particles/weapons/rifles/lasgun/lasgun_muzzle_elysian",
+    },
+}
 ```
 
 ## Optional parameters
