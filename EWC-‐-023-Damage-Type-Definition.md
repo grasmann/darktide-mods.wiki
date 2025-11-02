@@ -1,0 +1,1 @@
+# Damage Type Definition
