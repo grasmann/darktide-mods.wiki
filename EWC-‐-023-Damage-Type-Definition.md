@@ -9,6 +9,8 @@ Sound effects: [player_character_sound_event_aliases](https://github.com/Aussiem
 Muzzle flash effects can be found in the individual weapon templates.
 See: [Weapon Templates](https://github.com/Aussiemon/Darktide-Source-Code/tree/master/scripts/settings/equipment/weapon_templates)
 
+Player line effects: [player_line_effects](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/settings/effects/player_line_effects.lua)
+
 ## Example
 
 ```lua
