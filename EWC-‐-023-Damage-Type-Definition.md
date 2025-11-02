@@ -16,6 +16,12 @@ Gibbing settings: [gibbing_settings](https://github.com/Aussiemon/Darktide-Sourc
 ## Example
 
 ```lua
+local GibbingSettings = mod:original_require("scripts/settings/gibbing/gibbing_settings")
+local LineEffects = mod:original_require("scripts/settings/effects/line_effects")
+
+local gibbing_types = GibbingSettings.gibbing_types
+local gibbing_power = GibbingSettings.gibbing_power
+
 metal_crushing_heavy = {
     gibbing_type = gibbing_types.crushing,
     gibbing_power = gibbing_power.infinite,
